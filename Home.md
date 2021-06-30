@@ -6,4 +6,4 @@ Heres the link [link](https://Tangzh-jdsk.github.io/work)
 [LINK](https://Tangzh-jdsk.github.io/work)
 
 # Class3 -Today I learned how to make a dashboard by ctrl+c&ctrl+v yay. I also learned how to add some cool cards on the dashboard
-[LINK](https://Tangzh-jdsk.github.io/work)
+[LINK](https://Tangzh-jdsk.github.io/work/dash)
