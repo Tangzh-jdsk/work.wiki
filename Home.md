@@ -7,3 +7,6 @@ Heres the link [link](https://Tangzh-jdsk.github.io/work)
 
 # Class3 -Today I learned how to make a dashboard by ctrl+c&ctrl+v yay. I also learned how to add some cool cards on the dashboard
 [LINK](https://Tangzh-jdsk.github.io/work/dash)
+
+#class 4 today I made a website which can record the input and make it a list.
+Link:[1](https://Tangzh-jdsk.github.io/work/jstest2)
