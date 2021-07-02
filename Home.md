@@ -11,4 +11,4 @@ Heres the link [link](https://Tangzh-jdsk.github.io/work)
 # class 4 today I made a website which can record the input and make it a list.
 Link:[1](https://Tangzh-jdsk.github.io/work/jstest2)
 
-# Class5 Today I learned how to make a list of data using js arrays. I made a [list of covid deaths by countries](https://Tangzh-jdsk.github.io/work/jsontests)
+# Class5 Today I learned how to make a list of data using js arrays. I made a [list of covid deaths by countries](https://Tangzh-jdsk.github.io/work/jsontests.html)
