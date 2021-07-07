@@ -12,3 +12,6 @@ Heres the link [link](https://Tangzh-jdsk.github.io/work)
 Link:[1](https://Tangzh-jdsk.github.io/work/jstest2)
 
 # Class5 Today I learned how to make a list of data using js arrays. I made a [list of covid deaths by countries](https://Tangzh-jdsk.github.io/work/jsontests.html)
+
+# Class6 Today I made a map on the page.
+https://Tangzh-jdsk.github.io/work/jsontests.html
