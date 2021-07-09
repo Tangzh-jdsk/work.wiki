@@ -13,5 +13,11 @@ Link:[1](https://Tangzh-jdsk.github.io/work/jstest2)
 
 # Class5 Today I learned how to make a list of data using js arrays. I made a [list of covid deaths by countries](https://Tangzh-jdsk.github.io/work/jsontests.html)
 
-# Class6 Today I made a map on the page.
+# Class 7 Today I made a map on the page.
+https://Tangzh-jdsk.github.io/work/dash.html
+
+# class 8 Today I drew circles, size depending on the covid deaths, on the map.
+https://Tangzh-jdsk.github.io/work/dash.html
+
+# Class 9 I had some emergency and didn't get to the class on time, but I made charts on the dashboard and added some final touches like changing the text and the color 
 https://Tangzh-jdsk.github.io/work/dash.html
